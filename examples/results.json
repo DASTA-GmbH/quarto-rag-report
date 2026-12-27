@@ -1,0 +1,44 @@
+[
+  {
+    "id": "T1",
+    "findings": [
+      {
+        "Stage": "context",
+        "ID": "B3",
+        "Reason": "missing required source"
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "findings": []
+  },
+  {
+    "id": "T3",
+    "findings": [
+      {
+        "Stage": "hits",
+        "ID": "B4",
+        "Reason": "missing required source"
+      }
+    ]
+  },
+  {
+    "id": "T4",
+    "findings": []
+  },
+  {
+    "id": "T5",
+    "findings": [
+      {
+        "Stage": "hits",
+        "ID": "B6",
+        "Reason": "access denied"
+      }
+    ]
+  },
+  {
+    "id": "T6",
+    "findings": []
+  }
+]

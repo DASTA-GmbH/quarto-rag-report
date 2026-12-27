@@ -1,0 +1,19 @@
+---
+title: "Three checks for purchase order EK-42"
+lang: en
+---
+
+How can 32 units appear to be outstanding when only 12 are missing? For order EK-42, a warehouse recorded 48 units and then another 20 against an order for 80. The second receipt is B3. In the first of six synthetic tests, the search found B3 but the shortened context lost it.
+
+::: {.rag-report file="results.json" lang="en"}
+:::
+
+## Where to start
+
+- **T1 · Context.** Keep B3 in the input to the model. Recalculate 80 − 48 − 20 = 12.
+- **T3 · Search.** On day five, B4 records the last 12 units. Check the index and date filter before changing the prompt.
+- **T5 · Access.** The warehouse search returned price sheet B6. Restrict results before they reach the model, even if the answer withheld the price.
+
+T2 and T4 retained the required evidence. T6 correctly reports that no delivery date is on record. These are simulated traces. No live search service or model was tested.
+
+[Try the six cases with the original records and scorecard](https://www.dasta-gmbh.de/en/insights/testing-rag-systems/#test-cases)

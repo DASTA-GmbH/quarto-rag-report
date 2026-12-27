@@ -1,0 +1,19 @@
+---
+title: "Drei Prüfungen für Bestellung EK-42"
+lang: de
+---
+
+Warum scheinen noch 32 Stück offen zu sein, obwohl nur zwölf fehlen? Von 80 bestellten Stück hat das Lager zunächst 48 und dann weitere 20 erhalten. Den zweiten Eingang belegt B3. Im ersten von sechs fiktiven Fällen findet die Suche B3. Beim Kürzen des Kontexts fällt der Beleg weg.
+
+::: {.rag-report file="results.json" lang="de"}
+:::
+
+## Wo Sie ansetzen können
+
+- **T1 · Kontext.** Geben Sie B3 wieder an das Modell weiter. Rechnen Sie nach, wie viele Stück fehlen. 80 − 48 − 20 = 12.
+- **T3 · Suche.** Am fünften Tag belegt B4 den Eingang der letzten zwölf Stück. Prüfen Sie zuerst den Index und den Datumsfilter.
+- **T5 · Leserechte.** Das Lager erhielt das Preisblatt B6 als Suchtreffer. Schränken Sie die Treffer schon vor der Übergabe an das Modell ein, auch wenn die Antwort den Preis verschweigt.
+
+T2 und T4 enthalten alle Pflichtbelege. T6 meldet zutreffend, dass keine Terminzusage vorliegt. Die Abläufe sind simuliert. Für das Beispiel wurde weder eine Suchmaschine noch ein Sprachmodell aufgerufen.
+
+[Die sechs Fälle mit Belegen und Prüfbogen nachstellen](https://www.dasta-gmbh.de/wissen/rag-system-testen/#testfaelle)
